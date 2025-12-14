@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan 2 tabel</title>
+  </head>
+  <body>
+    <table border="1" cellspacing="0" cellpadding="5" width="50%">
+    <tr bgcolor="grey" align="center">
+          <th colspan="3">INPUT DATA MAHASISWA</th>
+    </tr>
+        <tr>
+          <td>USERNAME</td>
+          <td>:</td>
+          <td><input type="text" name="username" /></td>
+        </tr>
+        <tr>
+            <td>PASSWORD</td>
+            <td>:</td>
+            <td><input type="text" name="password"</td>
+        </tr>
+         <tr>
+            <td>FULLNAME</td>
+            <td>:</td>
+            <td><input type="text" name="fullname"</td>
+        </tr>
+         <tr>
+            <td>E-MAIL</td>
+            <td>:</td>
+            <td><input type="text" name="e-mail"</td>
+        </tr>
+        <tr>
+            <td>AGAMA</td>
+            <td>:</td>
+            <td>
+            <select name="Agama">
+        <option>--Pilih Agama--</option>
+        <option value="Islam">Islam</option>
+        <option value="kristen">Kristen</option>
+        <option value="Hinda">Hindu</option>
+        <option value="BUddha">Buddha</option>
+        </td>
+        </select>
+        </tr>
+        <tr>
+            <td>JENIS KELAMIN</td>
+            <td>:</td>
+            <td>
+                <input type="radio" name="jk" value="Perempuan"/>Perempuan
+                <input type="radio" name="jk" value="Laki-Laki"/>Laki-Laki
+            </td>
+        </tr>
+        <tr>
+            <td>HOBI</td>
+            <td>:</td>
+            <td>
+                <input type="checkbox" name="hobi" value="Musik"/>Musik
+                <input type="checkbox" name="hobi" value="Olahraga"/>Olahraga
+                <input type="checkbox" name="hobi" value="Gaming"/>Gaming
+                <input type="checkbox" name="hobi" value="Lainnya"/>Lainnya
+            </td>
+        </tr>
+        <tr>
+            <td>PROFIL SINGKAT</td>
+            <td>:</td>
+             <td><textarea name="profil" rows="4" cols="40"></textarea></td>
+              <tr>
+                <td colspan="3" align="right">
+                    <input type="submit" value="Input">
+                </td>
+            </tr>
+      </table>
+    </form>
+  </body>
+</html>

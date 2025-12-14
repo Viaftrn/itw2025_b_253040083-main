@@ -1,0 +1,94 @@
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+a:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+body {
+  font: 16px / 28px arial sans-serif;
+  background-color: gray;
+  color: blanchedalmond;
+}
+.container {
+  width: 960px;
+  margin: auto;
+  background-color: rgb(30, 74, 78);
+}
+
+header {
+  padding: 20px;
+}
+.header .judul {
+  font-size: 40px;
+  font-weight: bold;
+}
+.header ul li {
+  display: inline-block;
+  margin-top: 20px;
+  margin-right: 10px;
+}
+.header a {
+  text-decoration: none;
+  color: salmon;
+  padding: 3px;
+}
+.header a:hover {
+  background-color: blue;
+  color: white;
+}
+.hero {
+  height: 320px;
+  background-image: url(hero12.jpg);
+  background-size: cover;
+  background-position: 0 -200px;
+  border-top: 5px solid lightblue;
+  border-bottom: 5px solid salmon;
+}
+.main {
+  width: 600px;
+  padding: 20px;
+  box-sizing: border-box;
+  float: left;
+}
+
+.main h2 {
+  font-size: 28px;
+  font-weight: bold;
+}
+/*sidebar*/
+.sidebar {
+  width: 300px;
+}
+
+.main .penulis {
+  font-size: 11px;
+  margin-top: -5px;
+  color: black;
+}
+
+/*clearfix */
+.cf:before,
+.cf:after {
+  content: " "; /* 1 */
+  display: table; /* 2 */
+}
+
+.cf:after {
+  clear: both;
+}
