@@ -1,0 +1,8 @@
+body {
+  min-height: 200px;
+}
+
+.Jumbotron {
+  padding: 2rem 1rem;
+  background-color: white;
+}

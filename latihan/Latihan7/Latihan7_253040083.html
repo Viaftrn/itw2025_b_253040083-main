@@ -1,26 +1,161 @@
- <!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
-       <link href="output.css" rel="stylesheet">
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+
+    <!-- My css -->
+    <link rel="stylesheet" href="style.css" />
+
+    <title>My portofolio</title>
   </head>
   <body>
-    <h1 class="text-8xl font-bold underline underline text-transparent text-center my-8 
-    bg-linear-to-r from-purple-500 to-pink-500 bg-clip-text ">
-    Hello world!
-    </h1>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color: deepskyblue">
+      <div class="container">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--  Akhir Navbar -->
 
-    <div class="w-[600px] h-[200px] bg-pink-500 m-auto rounded-xl shadow-lg/100 shadow-blue-500
-    hover:bg-blue-800 hover:shadow-pink-900 transition-duration-500"></div>
+    <!-- Jumbotron -->
+    <section class="Jumbotron text-center">
+      <img src="img/4.jpg" alt="Novia Fitriani" width="100" />
+      <h1 class="display-4">Novia fitriani</h1>
+      <p class="lead">Mahasiswa Universitas Pasundan</p>
+    </section>
+    <!-- Akhir Jumbotron -->
 
-    <div class="w-[600px] h-[200px] m-auto rounded-xl shadow-lg/100 shadow-blue-500 mt-8 bg-linear-to-r from-purple-500 via-pink-500 to-indigo-500"></div>
+    <!-- About -->
+    <section id="about">
+      <div class="container">
+        <div class="row text-center mb-3">
+          <div class="col">
+            <h2>About Me</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center fs-5 text-center">
+          <div class="col-4">
+            <p>
+              Saya Novia Fitriani, mahasiswa Universitas Pasundan yang memiliki ketertarikan pada pengembangan diri dan dunia kreatif. Saya terbiasa bekerja dengan tanggung jawab, mampu belajar dengan cepat, dan siap menghadapi tantangan
+              baru untuk meningkatkan kemampuan saya.
+            </p>
+          </div>
+          <div class="col-4">
+            <p>
+              Saya Juga Memiliki Ketertarikan di bidang development Saat ini saya terus berusaha mempelajari dan mengembangkan kemampuan di dunia pengembangan aplikasi dan teknologi. Saya percaya bahwa proses belajar yang konsisten adalah
+              kunci untuk berkembang dan siap menghadapi tantangan baru.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir About -->
+
+    <!-- Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="row text-center">
+          <div class="col">
+            <h2>My Projects</h2>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <div class="card">
+              <img src="img/1.png" class="card-img-top" alt="projects1" />
+              <div class="card-body">
+                <p class="card-text">Gallery sederhana</p>
+                <p>Membuat gallery sederhana pada mata kuliah Internet dan Teknologi Web</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-3">
+            <div class="card">
+              <img src="img/2.png" class="card-img-top" alt="projects1" />
+              <div class="card-body">
+                <p class="card-text">Artikel sederhana</p>
+                <p>Membuat Artikel sederhana pada mata kuliah Internet dan Teknologi Web</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-3">
+            <div class="card">
+              <img src="img/3.png" class="card-img-top" alt="projects1" />
+              <div class="card-body">
+                <p class="card-text">CV sederhana</p>
+                <p>Membuat CV sederhana pada mata kuliah Internet dan Teknologi Web</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Akhir projects -->
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="row text-center mb-2">
+          <div class="col">
+            <h2>Contact</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <form>
+              <div class="mb-3">
+                <label for="nama" class="form-label">Nama Lengkap</label>
+                <input type="nama" class="form-control" id="nama" aria-describedby="nama" />
+              </div>
+              <div class="mb-3">
+                <label for="kontak" class="form-label">kontak</label>
+                <input type="kontak" class="form-control" id="Email" aria-describedby="kontak" />
+              </div>
+              <div class="mb-3">
+                <label for="catatan" class="form-label">catatan</label>
+                <textarea class="form-control" id="catatan" rows="3"></textarea>
+              </div>
+              <button type="button" class="btn btn-success px-4" onclick="kirimWA(6285795510823)">Kirim ke WhatsApp</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Akhir Contact -->
+
+    <!-- footer -->
+    <footer class="text-black text-center mb-3" style="background-color: darkturquoise">
+      <p>created With by Love <a href="https://www.instagram.com/viaa_ftrn7">Novia Fitriani</a></p>
+    </footer>
+    <!-- Akhir footer -->
+    <!-- Optional JavaScript; choose one of the two! -->
+
+    <!-- Option 1: Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
   </body>
 </html>
-    
-    
-    
-    
-    
